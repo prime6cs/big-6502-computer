@@ -1,6 +1,7 @@
-# Biggy's 6502 Computer
-## A Custom 8-bit Computer with Graphics Based on the W65C02 Microprocessor
+# Biggy's 6502 Computer: A Custom 8-bit Computer with Graphics Based on the W65C02 Microprocessor
 A custom 8-bit computer based on the W65C02S microprocessor, featuring an custom memory address architecture, clock system, peripherals, and a TTL-based VGA display.
+
+![VGA](Showcase/main2.jpg)
 
 ![Complete Build](Showcase/main.jpg)
 
